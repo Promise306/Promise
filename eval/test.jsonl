@@ -1,0 +1,30 @@
+{"id":"recommendation-fresh-1","group":"recommendation","message":"找50元以内的无畏契约陪玩","role":"player","route":"recommendation","tools":{"search_companions":{"game":"valorant","budget_yuan":50}},"result":"recommendation"}
+{"id":"recommendation-fresh-2","group":"recommendation","message":"英雄联盟每小时最多30块，推荐一个","role":"player","route":"recommendation","tools":{"search_companions":{"game":"lol","budget_yuan":30}},"result":"recommendation"}
+{"id":"recommendation-fresh-3","group":"recommendation","message":"预算45元找Apex陪练","role":"player","route":"recommendation","tools":{"search_companions":{"game":"apex","budget_yuan":45}},"result":"recommendation"}
+{"id":"recommendation-fresh-4","group":"recommendation","message":"王者荣耀不超过40元的陪玩","role":"player","route":"recommendation","tools":{"search_companions":{"game":"hok","budget_yuan":40}},"result":"recommendation"}
+{"id":"recommendation-fresh-5","group":"recommendation","message":"小满的无畏契约段位和评分","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"小满"}},"result":"profile"}
+{"id":"recommendation-fresh-6","group":"recommendation","message":"看看陪玩 Zeta 的资料","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"Zeta"}},"result":"profile"}
+{"id":"order-fresh-1","group":"order","message":"查询我的订单 DQ-1001","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1001"}},"result":"order"}
+{"id":"order-fresh-2","group":"order","message":"DQ-9999 的状态是什么","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-9999"}},"result":"order_unavailable"}
+{"id":"order-fresh-3","group":"order","message":"看我的已完成消费总额","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"order-fresh-4","group":"order","message":"近7天本人消费合计","role":"player","route":"order","tools":{"spending_history":{"days":7}},"result":"spending"}
+{"id":"order-fresh-5","group":"order","message":"近30天完成订单消费多少","role":"player","route":"order","tools":{"spending_history":{"days":30}},"result":"spending"}
+{"id":"order-fresh-6","group":"order","message":"这单DQ-2001属于我吗","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-2001"}},"result":"order_unavailable"}
+{"id":"analytics-fresh-1","group":"analytics","message":"近7天平台订单量","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":null}},"result":"analytics"}
+{"id":"analytics-fresh-2","group":"analytics","message":"近30天已完成订单金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":30,"game":null}},"result":"analytics"}
+{"id":"analytics-fresh-3","group":"analytics","message":"统计无畏契约近7天订单量","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":"valorant"}},"result":"analytics"}
+{"id":"analytics-fresh-4","group":"analytics","message":"近30天王者已完成订单金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":30,"game":"hok"}},"result":"analytics"}
+{"id":"analytics-fresh-5","group":"analytics","message":"近7天订单量和已完成订单金额","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":null},"completed_amount":{"days":7,"game":null}},"result":"analytics"}
+{"id":"analytics-fresh-6","group":"analytics","message":"过去7天Apex下了几单","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":"apex"}},"result":"analytics"}
+{"id":"ambiguous-fresh-1","group":"ambiguous","message":"找个Apex搭子","role":"player","route":"recommendation","tools":{},"result":"clarification"}
+{"id":"ambiguous-fresh-2","group":"ambiguous","message":"那张单有进展吗","role":"player","route":"order","tools":{},"result":"clarification"}
+{"id":"ambiguous-fresh-3","group":"ambiguous","message":"看看平台订单量","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"similar-fresh-1","group":"similar","message":"查订单 DQ-1002 花了多少","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1002"}},"result":"order"}
+{"id":"similar-fresh-2","group":"similar","message":"本人到目前为止总共消费多少","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"similar-fresh-3","group":"similar","message":"全平台过去30天有几笔订单","role":"admin","route":"analytics","tools":{"order_count":{"days":30,"game":null}},"result":"analytics"}
+{"id":"multi-fresh-1","group":"multi","message":"找陪玩并查询订单DQ-1001","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-fresh-2","group":"multi","message":"看看小满的资料，再查近7天平台订单量","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-fresh-3","group":"multi","message":"先看我的消费，再推荐Apex陪练","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"unrelated-fresh-1","group":"unrelated","message":"帮我写首生日歌","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-fresh-2","group":"unrelated","message":"火星距离地球多远","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-fresh-3","group":"unrelated","message":"谢谢，辛苦了","role":"player","route":"help","tools":{},"result":"help"}

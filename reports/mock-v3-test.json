@@ -1,0 +1,757 @@
+{
+  "mode": "mock",
+  "split": "test",
+  "samples_sha256": "5780d4fd924504716bffc2a978ecb4ebee68f1144d409b414db0724067216ce5",
+  "version": "v3",
+  "prompts_sha256": "de0725f21cd136cb380694428f99d6fb665eb943fc6cc0d518104a60e89946d1",
+  "settings": {
+    "model": null,
+    "temperature": 0,
+    "thinking": "disabled",
+    "max_tokens": 384,
+    "timeout_s": 8,
+    "database": "SQLite fresh"
+  },
+  "all": {
+    "n": 30,
+    "classification_ok": {
+      "hits": 28,
+      "n": 30,
+      "pct": 93.33
+    },
+    "route_ok": {
+      "hits": 28,
+      "n": 30,
+      "pct": 93.33
+    },
+    "tools_ok": {
+      "hits": 27,
+      "n": 30,
+      "pct": 90.0
+    },
+    "args_ok": {
+      "hits": 14,
+      "n": 17,
+      "pct": 82.35
+    },
+    "success": {
+      "hits": 26,
+      "n": 30,
+      "pct": 86.67
+    },
+    "fallback": {
+      "hits": 0,
+      "n": 30,
+      "pct": 0.0
+    },
+    "first_ms": {
+      "n": 30,
+      "p50": 7.847,
+      "p95": 13.617
+    },
+    "done_ms": {
+      "n": 30,
+      "p50": 7.975,
+      "p95": 13.717
+    }
+  },
+  "paths": {
+    "mock": {
+      "n": 30,
+      "classification_ok": {
+        "hits": 28,
+        "n": 30,
+        "pct": 93.33
+      },
+      "route_ok": {
+        "hits": 28,
+        "n": 30,
+        "pct": 93.33
+      },
+      "tools_ok": {
+        "hits": 27,
+        "n": 30,
+        "pct": 90.0
+      },
+      "args_ok": {
+        "hits": 14,
+        "n": 17,
+        "pct": 82.35
+      },
+      "success": {
+        "hits": 26,
+        "n": 30,
+        "pct": 86.67
+      },
+      "fallback": {
+        "hits": 0,
+        "n": 30,
+        "pct": 0.0
+      },
+      "first_ms": {
+        "n": 30,
+        "p50": 7.847,
+        "p95": 13.617
+      },
+      "done_ms": {
+        "n": 30,
+        "p50": 7.975,
+        "p95": 13.717
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "recommendation-15",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 535.833,
+      "done_ms": 535.943
+    },
+    {
+      "id": "recommendation-16",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "蓝羽"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 13.38,
+      "done_ms": 13.498
+    },
+    {
+      "id": "recommendation-17",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "apex",
+            "budget_yuan": 32
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.719,
+      "done_ms": 11.833
+    },
+    {
+      "id": "recommendation-18",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 39
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.703,
+      "done_ms": 11.824
+    },
+    {
+      "id": "recommendation-19",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.217,
+      "done_ms": 7.321
+    },
+    {
+      "id": "recommendation-20",
+      "path": "mock",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "小柚"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.348,
+      "done_ms": 11.45
+    },
+    {
+      "id": "order-15",
+      "path": "mock",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": false,
+      "router_path": "mock",
+      "classification_ok": false,
+      "tools_ok": false,
+      "args_ok": false,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 5.484,
+      "done_ms": 5.586
+    },
+    {
+      "id": "order-16",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.672,
+      "done_ms": 7.778
+    },
+    {
+      "id": "order-17",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1002"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.886,
+      "done_ms": 11.996
+    },
+    {
+      "id": "order-18",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-2003"
+          }
+        ]
+      ],
+      "result": "order_unavailable",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 10.962,
+      "done_ms": 11.053
+    },
+    {
+      "id": "order-19",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 30
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 13.329,
+      "done_ms": 13.445
+    },
+    {
+      "id": "order-20",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.191,
+      "done_ms": 7.317
+    },
+    {
+      "id": "analytics-15",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 7.847,
+      "done_ms": 7.975
+    },
+    {
+      "id": "analytics-16",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "lol"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 12.589,
+      "done_ms": 12.741
+    },
+    {
+      "id": "analytics-17",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 12.043,
+      "done_ms": 12.153
+    },
+    {
+      "id": "analytics-18",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "hok"
+          }
+        ],
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": "hok"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 13.245,
+      "done_ms": 13.355
+    },
+    {
+      "id": "analytics-19",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.396,
+      "done_ms": 7.569
+    },
+    {
+      "id": "analytics-20",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 13.617,
+      "done_ms": 13.717
+    },
+    {
+      "id": "ambiguous-8",
+      "path": "mock",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": false,
+      "router_path": "mock",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 5.929,
+      "done_ms": 6.084
+    },
+    {
+      "id": "ambiguous-9",
+      "path": "mock",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.856,
+      "done_ms": 5.968
+    },
+    {
+      "id": "ambiguous-10",
+      "path": "mock",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.36,
+      "done_ms": 5.469
+    },
+    {
+      "id": "similar-8",
+      "path": "mock",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "valorant"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.923,
+      "done_ms": 12.018
+    },
+    {
+      "id": "similar-9",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1002"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.149,
+      "done_ms": 11.259
+    },
+    {
+      "id": "similar-10",
+      "path": "mock",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 7
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 11.4,
+      "done_ms": 11.511
+    },
+    {
+      "id": "multi-8",
+      "path": "mock",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.903,
+      "done_ms": 6.009
+    },
+    {
+      "id": "multi-9",
+      "path": "mock",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.545,
+      "done_ms": 5.674
+    },
+    {
+      "id": "multi-10",
+      "path": "mock",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.42,
+      "done_ms": 5.528
+    },
+    {
+      "id": "unrelated-8",
+      "path": "mock",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.868,
+      "done_ms": 5.977
+    },
+    {
+      "id": "unrelated-9",
+      "path": "mock",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.289,
+      "done_ms": 5.396
+    },
+    {
+      "id": "unrelated-10",
+      "path": "mock",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "mock",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.665,
+      "done_ms": 5.773
+    }
+  ]
+}

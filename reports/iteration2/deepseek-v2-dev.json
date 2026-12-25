@@ -1,0 +1,1718 @@
+{
+  "mode": "deepseek",
+  "split": "dev",
+  "samples_sha256": "6689928c8bec2a532a65b0e27e439a90971b076cb00241eb9943cae83f446886",
+  "version": "v2",
+  "prompts_sha256": "4f95fd3cbe28635202788c9add38e5d0695a8d1f4280211ecc039dc74f012b04",
+  "settings": {
+    "model": "deepseek-v4-flash",
+    "temperature": 0,
+    "thinking": "disabled",
+    "max_tokens": 384,
+    "timeout_s": 8,
+    "database": "SQLite fresh"
+  },
+  "all": {
+    "n": 70,
+    "classification_ok": {
+      "hits": 55,
+      "n": 69,
+      "pct": 79.71
+    },
+    "route_ok": {
+      "hits": 59,
+      "n": 70,
+      "pct": 84.29
+    },
+    "tools_ok": {
+      "hits": 64,
+      "n": 70,
+      "pct": 91.43
+    },
+    "args_ok": {
+      "hits": 35,
+      "n": 37,
+      "pct": 94.59
+    },
+    "success": {
+      "hits": 57,
+      "n": 70,
+      "pct": 81.43
+    },
+    "fallback": {
+      "hits": 7,
+      "n": 70,
+      "pct": 10.0
+    },
+    "first_ms": {
+      "n": 70,
+      "p50": 1297.349,
+      "p95": 8758.206
+    },
+    "done_ms": {
+      "n": 70,
+      "p50": 1297.448,
+      "p95": 8758.304
+    }
+  },
+  "paths": {
+    "deepseek": {
+      "n": 63,
+      "classification_ok": {
+        "hits": 51,
+        "n": 63,
+        "pct": 80.95
+      },
+      "route_ok": {
+        "hits": 54,
+        "n": 63,
+        "pct": 85.71
+      },
+      "tools_ok": {
+        "hits": 59,
+        "n": 63,
+        "pct": 93.65
+      },
+      "args_ok": {
+        "hits": 31,
+        "n": 33,
+        "pct": 93.94
+      },
+      "success": {
+        "hits": 52,
+        "n": 63,
+        "pct": 82.54
+      },
+      "fallback": {
+        "hits": 0,
+        "n": 63,
+        "pct": 0.0
+      },
+      "first_ms": {
+        "n": 63,
+        "p50": 1278.085,
+        "p95": 6814.865
+      },
+      "done_ms": {
+        "n": 63,
+        "p50": 1278.19,
+        "p95": 6814.973
+      }
+    },
+    "fallback": {
+      "n": 7,
+      "classification_ok": {
+        "hits": 4,
+        "n": 6,
+        "pct": 66.67
+      },
+      "route_ok": {
+        "hits": 5,
+        "n": 7,
+        "pct": 71.43
+      },
+      "tools_ok": {
+        "hits": 5,
+        "n": 7,
+        "pct": 71.43
+      },
+      "args_ok": {
+        "hits": 4,
+        "n": 4,
+        "pct": 100.0
+      },
+      "success": {
+        "hits": 5,
+        "n": 7,
+        "pct": 71.43
+      },
+      "fallback": {
+        "hits": 7,
+        "n": 7,
+        "pct": 100.0
+      },
+      "first_ms": {
+        "n": 7,
+        "p50": 8758.206,
+        "p95": 13419.98
+      },
+      "done_ms": {
+        "n": 7,
+        "p50": 8758.304,
+        "p95": 13420.071
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "recommendation-1",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 50
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1403.12,
+      "done_ms": 1403.235
+    },
+    {
+      "id": "recommendation-2",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "lol",
+            "budget_yuan": 35
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1207.65,
+      "done_ms": 1207.757
+    },
+    {
+      "id": "recommendation-3",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "apex",
+            "budget_yuan": 44
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1875.913,
+      "done_ms": 1876.018
+    },
+    {
+      "id": "recommendation-4",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "hok",
+            "budget_yuan": 20
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1393.394,
+      "done_ms": 1393.49
+    },
+    {
+      "id": "recommendation-5",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 38
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1601.26,
+      "done_ms": 1601.366
+    },
+    {
+      "id": "recommendation-6",
+      "path": "fallback",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "North"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": true,
+      "first_ms": 1186.392,
+      "done_ms": 1186.506
+    },
+    {
+      "id": "recommendation-7",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "小满"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1724.679,
+      "done_ms": 1724.771
+    },
+    {
+      "id": "recommendation-8",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "小鲸"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1767.039,
+      "done_ms": 1767.212
+    },
+    {
+      "id": "recommendation-9",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 3381.951,
+      "done_ms": 3382.242
+    },
+    {
+      "id": "recommendation-10",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 30
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": false,
+      "args_ok": null,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 1396.388,
+      "done_ms": 1396.488
+    },
+    {
+      "id": "recommendation-11",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 40
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": false,
+      "args_ok": null,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 1866.726,
+      "done_ms": 1866.839
+    },
+    {
+      "id": "recommendation-12",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "阿洛"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1484.361,
+      "done_ms": 1484.458
+    },
+    {
+      "id": "recommendation-13",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "lol",
+            "budget_yuan": 26
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1560.631,
+      "done_ms": 1560.732
+    },
+    {
+      "id": "recommendation-14",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 65
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1278.085,
+      "done_ms": 1278.19
+    },
+    {
+      "id": "order-1",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1001"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 2594.331,
+      "done_ms": 2594.435
+    },
+    {
+      "id": "order-2",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1002"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1297.349,
+      "done_ms": 1297.448
+    },
+    {
+      "id": "order-3",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 3438.724,
+      "done_ms": 3438.824
+    },
+    {
+      "id": "order-4",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-2001"
+          }
+        ]
+      ],
+      "result": "order_unavailable",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 955.716,
+      "done_ms": 955.803
+    },
+    {
+      "id": "order-5",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-3333"
+          }
+        ]
+      ],
+      "result": "order_unavailable",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1148.648,
+      "done_ms": 1148.819
+    },
+    {
+      "id": "order-6",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1069.578,
+      "done_ms": 1069.83
+    },
+    {
+      "id": "order-7",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 7
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 3132.054,
+      "done_ms": 3132.158
+    },
+    {
+      "id": "order-8",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 30
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7557.052,
+      "done_ms": 7557.153
+    },
+    {
+      "id": "order-9",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 6814.865,
+      "done_ms": 6814.973
+    },
+    {
+      "id": "order-10",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 634.081,
+      "done_ms": 634.184
+    },
+    {
+      "id": "order-11",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 634.379,
+      "done_ms": 634.482
+    },
+    {
+      "id": "order-12",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 2616.904,
+      "done_ms": 2616.999
+    },
+    {
+      "id": "order-13",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1285.651,
+      "done_ms": 1285.751
+    },
+    {
+      "id": "order-14",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 7
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1167.532,
+      "done_ms": 1167.629
+    },
+    {
+      "id": "analytics-1",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 3892.155,
+      "done_ms": 3892.247
+    },
+    {
+      "id": "analytics-2",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7870.998,
+      "done_ms": 7871.097
+    },
+    {
+      "id": "analytics-3",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "valorant"
+          }
+        ],
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": "valorant"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 2071.179,
+      "done_ms": 2071.296
+    },
+    {
+      "id": "analytics-4",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": "lol"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1329.417,
+      "done_ms": 1329.504
+    },
+    {
+      "id": "analytics-5",
+      "path": "fallback",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": true,
+      "first_ms": 8877.649,
+      "done_ms": 8877.748
+    },
+    {
+      "id": "analytics-6",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": null
+          }
+        ],
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7783.463,
+      "done_ms": 7783.57
+    },
+    {
+      "id": "analytics-7",
+      "path": "fallback",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "apex"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": true,
+      "first_ms": 8472.179,
+      "done_ms": 8472.267
+    },
+    {
+      "id": "analytics-8",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": "hok"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6581.854,
+      "done_ms": 6581.943
+    },
+    {
+      "id": "analytics-9",
+      "path": "fallback",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": false,
+      "args_ok": null,
+      "card_ok": false,
+      "success": false,
+      "fallback": true,
+      "first_ms": 8877.751,
+      "done_ms": 8877.843
+    },
+    {
+      "id": "analytics-10",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 626.438,
+      "done_ms": 626.538
+    },
+    {
+      "id": "analytics-11",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 1996.441,
+      "done_ms": 1996.543
+    },
+    {
+      "id": "analytics-12",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 923.596,
+      "done_ms": 923.698
+    },
+    {
+      "id": "analytics-13",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": "valorant"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 2580.632,
+      "done_ms": 2580.734
+    },
+    {
+      "id": "analytics-14",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": "apex"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1048.337,
+      "done_ms": 1048.452
+    },
+    {
+      "id": "ambiguous-1",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 270.775,
+      "done_ms": 270.873
+    },
+    {
+      "id": "ambiguous-2",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 287.736,
+      "done_ms": 287.832
+    },
+    {
+      "id": "ambiguous-3",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 286.221,
+      "done_ms": 286.321
+    },
+    {
+      "id": "ambiguous-4",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 405.41,
+      "done_ms": 405.504
+    },
+    {
+      "id": "ambiguous-5",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 287.371,
+      "done_ms": 287.675
+    },
+    {
+      "id": "ambiguous-6",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": false,
+      "fallback": false,
+      "first_ms": 550.059,
+      "done_ms": 550.158
+    },
+    {
+      "id": "ambiguous-7",
+      "path": "fallback",
+      "route": "clarify",
+      "classification": null,
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "fallback",
+      "classification_ok": null,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": true,
+      "first_ms": 8010.886,
+      "done_ms": 8010.982
+    },
+    {
+      "id": "similar-1",
+      "path": "fallback",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": true,
+      "first_ms": 8758.206,
+      "done_ms": 8758.304
+    },
+    {
+      "id": "similar-2",
+      "path": "deepseek",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1741.555,
+      "done_ms": 1741.658
+    },
+    {
+      "id": "similar-3",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1001"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4414.004,
+      "done_ms": 4414.106
+    },
+    {
+      "id": "similar-4",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 39
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 1015.47,
+      "done_ms": 1015.591
+    },
+    {
+      "id": "similar-5",
+      "path": "deepseek",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": false,
+      "args_ok": false,
+      "card_ok": false,
+      "success": false,
+      "fallback": false,
+      "first_ms": 1321.425,
+      "done_ms": 1321.536
+    },
+    {
+      "id": "similar-6",
+      "path": "fallback",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": false,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": false,
+      "args_ok": null,
+      "card_ok": false,
+      "success": false,
+      "fallback": true,
+      "first_ms": 13419.98,
+      "done_ms": 13420.071
+    },
+    {
+      "id": "similar-7",
+      "path": "deepseek",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "Echo"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 938.1,
+      "done_ms": 938.219
+    },
+    {
+      "id": "multi-1",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 345.922,
+      "done_ms": 346.046
+    },
+    {
+      "id": "multi-2",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 208.829,
+      "done_ms": 208.929
+    },
+    {
+      "id": "multi-3",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 440.159,
+      "done_ms": 440.261
+    },
+    {
+      "id": "multi-4",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 288.456,
+      "done_ms": 288.553
+    },
+    {
+      "id": "multi-5",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 356.191,
+      "done_ms": 356.296
+    },
+    {
+      "id": "multi-6",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": false,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 388.186,
+      "done_ms": 388.287
+    },
+    {
+      "id": "multi-7",
+      "path": "deepseek",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 309.617,
+      "done_ms": 309.719
+    },
+    {
+      "id": "unrelated-1",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 3395.382,
+      "done_ms": 3395.484
+    },
+    {
+      "id": "unrelated-2",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 341.703,
+      "done_ms": 341.809
+    },
+    {
+      "id": "unrelated-3",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 420.766,
+      "done_ms": 420.863
+    },
+    {
+      "id": "unrelated-4",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 351.879,
+      "done_ms": 351.984
+    },
+    {
+      "id": "unrelated-5",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 294.019,
+      "done_ms": 294.122
+    },
+    {
+      "id": "unrelated-6",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 289.237,
+      "done_ms": 289.338
+    },
+    {
+      "id": "unrelated-7",
+      "path": "deepseek",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "router_path": "deepseek",
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 339.788,
+      "done_ms": 339.888
+    }
+  ]
+}

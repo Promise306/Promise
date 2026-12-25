@@ -1,0 +1,54 @@
+name: duoqueue
+services:
+  mysql:
+    image: "${MYSQL_IMAGE:-mysql:8.4}"
+    environment:
+      MYSQL_ROOT_PASSWORD: duoqueue-local-root
+      MYSQL_ROOT_HOST: "%"
+      MYSQL_DATABASE: duoqueue
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysql -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" -e 'SELECT 1' >/dev/null 2>&1"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+  bootstrap:
+    image: duoqueue-api:local
+    build:
+      context: .
+      args:
+        PYTHON_IMAGE: "${PYTHON_IMAGE:-python:3.12-slim}"
+    pull_policy: build
+    command: ["python", "-m", "app.bootstrap"]
+    environment:
+      BOOTSTRAP_DATABASE_URL: mysql+aiomysql://root:duoqueue-local-root@mysql/duoqueue?charset=utf8mb4
+      QUERY_PASSWORD: duoqueue-local-query
+      ANALYTICS_PASSWORD: duoqueue-local-analytics
+    depends_on:
+      mysql:
+        condition: service_healthy
+  api:
+    image: duoqueue-api:local
+    pull_policy: never
+    environment:
+      DATABASE_URL: mysql+aiomysql://duoquery:duoqueue-local-query@mysql/duoqueue?charset=utf8mb4
+      ANALYTICS_DATABASE_URL: mysql+aiomysql://duostats:duoqueue-local-analytics@mysql/duoqueue?charset=utf8mb4
+      DEEPSEEK_API_KEY: "${DEEPSEEK_API_KEY:-}"
+      JWT_SECRET: "${JWT_SECRET:-}"
+      PROMPT_FILE: /config/prompts.json
+    volumes:
+      - ./app/prompts.json:/config/prompts.json:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:8000/api/health', timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    depends_on:
+      bootstrap:
+        condition: service_completed_successfully
+volumes:
+  mysql-data:

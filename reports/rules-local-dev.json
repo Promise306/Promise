@@ -1,0 +1,1587 @@
+{
+  "mode": "rules",
+  "split": "dev",
+  "samples_sha256": "60dea01aac51a60020975be2d51400bcaa33559c2812d3100e24a76090c29f57",
+  "version": null,
+  "prompts_sha256": "de0725f21cd136cb380694428f99d6fb665eb943fc6cc0d518104a60e89946d1",
+  "settings": {
+    "model": null,
+    "temperature": 0,
+    "thinking": "disabled",
+    "max_tokens": 384,
+    "timeout_s": 8,
+    "database": "SQLite fresh"
+  },
+  "all": {
+    "n": 70,
+    "classification_ok": {
+      "hits": 70,
+      "n": 70,
+      "pct": 100.0
+    },
+    "route_ok": {
+      "hits": 70,
+      "n": 70,
+      "pct": 100.0
+    },
+    "tools_ok": {
+      "hits": 70,
+      "n": 70,
+      "pct": 100.0
+    },
+    "args_ok": {
+      "hits": 37,
+      "n": 37,
+      "pct": 100.0
+    },
+    "success": {
+      "hits": 70,
+      "n": 70,
+      "pct": 100.0
+    },
+    "fallback": {
+      "hits": 0,
+      "n": 70,
+      "pct": 0.0
+    },
+    "first_ms": {
+      "n": 70,
+      "p50": 6.15,
+      "p95": 8.487
+    },
+    "done_ms": {
+      "n": 70,
+      "p50": 6.251,
+      "p95": 8.618
+    }
+  },
+  "paths": {
+    "rules": {
+      "n": 70,
+      "classification_ok": {
+        "hits": 70,
+        "n": 70,
+        "pct": 100.0
+      },
+      "route_ok": {
+        "hits": 70,
+        "n": 70,
+        "pct": 100.0
+      },
+      "tools_ok": {
+        "hits": 70,
+        "n": 70,
+        "pct": 100.0
+      },
+      "args_ok": {
+        "hits": 37,
+        "n": 37,
+        "pct": 100.0
+      },
+      "success": {
+        "hits": 70,
+        "n": 70,
+        "pct": 100.0
+      },
+      "fallback": {
+        "hits": 0,
+        "n": 70,
+        "pct": 0.0
+      },
+      "first_ms": {
+        "n": 70,
+        "p50": 6.15,
+        "p95": 8.487
+      },
+      "done_ms": {
+        "n": 70,
+        "p50": 6.251,
+        "p95": 8.618
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "recommendation-1",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 50
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 12.786,
+      "done_ms": 12.907
+    },
+    {
+      "id": "recommendation-2",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "lol",
+            "budget_yuan": 35
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.889,
+      "done_ms": 7.0
+    },
+    {
+      "id": "recommendation-3",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "apex",
+            "budget_yuan": 44
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.151,
+      "done_ms": 7.263
+    },
+    {
+      "id": "recommendation-4",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "hok",
+            "budget_yuan": 20
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.72,
+      "done_ms": 6.825
+    },
+    {
+      "id": "recommendation-5",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 38
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.515,
+      "done_ms": 6.635
+    },
+    {
+      "id": "recommendation-6",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "North"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.17,
+      "done_ms": 8.28
+    },
+    {
+      "id": "recommendation-7",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "小满"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.583,
+      "done_ms": 6.682
+    },
+    {
+      "id": "recommendation-8",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "小鲸"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.438,
+      "done_ms": 6.529
+    },
+    {
+      "id": "recommendation-9",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.565,
+      "done_ms": 4.666
+    },
+    {
+      "id": "recommendation-10",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.457,
+      "done_ms": 4.562
+    },
+    {
+      "id": "recommendation-11",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.537,
+      "done_ms": 4.64
+    },
+    {
+      "id": "recommendation-12",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "阿洛"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.15,
+      "done_ms": 6.251
+    },
+    {
+      "id": "recommendation-13",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "lol",
+            "budget_yuan": 26
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.47,
+      "done_ms": 6.578
+    },
+    {
+      "id": "recommendation-14",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 65
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.886,
+      "done_ms": 7.001
+    },
+    {
+      "id": "order-1",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1001"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.862,
+      "done_ms": 8.008
+    },
+    {
+      "id": "order-2",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1002"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.78,
+      "done_ms": 7.891
+    },
+    {
+      "id": "order-3",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1003"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.577,
+      "done_ms": 6.686
+    },
+    {
+      "id": "order-4",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-2001"
+          }
+        ]
+      ],
+      "result": "order_unavailable",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.176,
+      "done_ms": 7.279
+    },
+    {
+      "id": "order-5",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-3333"
+          }
+        ]
+      ],
+      "result": "order_unavailable",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.17,
+      "done_ms": 7.257
+    },
+    {
+      "id": "order-6",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.664,
+      "done_ms": 8.777
+    },
+    {
+      "id": "order-7",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 7
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.009,
+      "done_ms": 8.126
+    },
+    {
+      "id": "order-8",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 30
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.056,
+      "done_ms": 8.171
+    },
+    {
+      "id": "order-9",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.964,
+      "done_ms": 5.075
+    },
+    {
+      "id": "order-10",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.175,
+      "done_ms": 5.286
+    },
+    {
+      "id": "order-11",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.437,
+      "done_ms": 5.538
+    },
+    {
+      "id": "order-12",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.096,
+      "done_ms": 5.196
+    },
+    {
+      "id": "order-13",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.721,
+      "done_ms": 7.854
+    },
+    {
+      "id": "order-14",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": 7
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.815,
+      "done_ms": 7.938
+    },
+    {
+      "id": "analytics-1",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.871,
+      "done_ms": 7.973
+    },
+    {
+      "id": "analytics-2",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.487,
+      "done_ms": 8.618
+    },
+    {
+      "id": "analytics-3",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "valorant"
+          }
+        ],
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": "valorant"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 10.726,
+      "done_ms": 10.853
+    },
+    {
+      "id": "analytics-4",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": "lol"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.218,
+      "done_ms": 7.31
+    },
+    {
+      "id": "analytics-5",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.271,
+      "done_ms": 7.401
+    },
+    {
+      "id": "analytics-6",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": null
+          }
+        ],
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.063,
+      "done_ms": 8.167
+    },
+    {
+      "id": "analytics-7",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 7,
+            "game": "apex"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.044,
+      "done_ms": 7.15
+    },
+    {
+      "id": "analytics-8",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": "hok"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.188,
+      "done_ms": 7.284
+    },
+    {
+      "id": "analytics-9",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.654,
+      "done_ms": 4.773
+    },
+    {
+      "id": "analytics-10",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.106,
+      "done_ms": 5.205
+    },
+    {
+      "id": "analytics-11",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.688,
+      "done_ms": 4.791
+    },
+    {
+      "id": "analytics-12",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.12,
+      "done_ms": 5.239
+    },
+    {
+      "id": "analytics-13",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "order_count",
+          {
+            "days": 30,
+            "game": "valorant"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 8.009,
+      "done_ms": 8.115
+    },
+    {
+      "id": "analytics-14",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 30,
+            "game": "apex"
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.808,
+      "done_ms": 6.923
+    },
+    {
+      "id": "ambiguous-1",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.577,
+      "done_ms": 5.687
+    },
+    {
+      "id": "ambiguous-2",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.124,
+      "done_ms": 5.223
+    },
+    {
+      "id": "ambiguous-3",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.874,
+      "done_ms": 4.978
+    },
+    {
+      "id": "ambiguous-4",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.117,
+      "done_ms": 6.221
+    },
+    {
+      "id": "ambiguous-5",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.53,
+      "done_ms": 4.631
+    },
+    {
+      "id": "ambiguous-6",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.664,
+      "done_ms": 4.77
+    },
+    {
+      "id": "ambiguous-7",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.556,
+      "done_ms": 4.656
+    },
+    {
+      "id": "similar-1",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.791,
+      "done_ms": 6.9
+    },
+    {
+      "id": "similar-2",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [
+        [
+          "completed_amount",
+          {
+            "days": 7,
+            "game": null
+          }
+        ]
+      ],
+      "result": "analytics",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.896,
+      "done_ms": 7.001
+    },
+    {
+      "id": "similar-3",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "order_detail",
+          {
+            "order_code": "DQ-1001"
+          }
+        ]
+      ],
+      "result": "order",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.807,
+      "done_ms": 6.913
+    },
+    {
+      "id": "similar-4",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "search_companions",
+          {
+            "game": "valorant",
+            "budget_yuan": 39
+          }
+        ]
+      ],
+      "result": "recommendation",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.718,
+      "done_ms": 6.829
+    },
+    {
+      "id": "similar-5",
+      "path": "rules",
+      "route": "order",
+      "classification": "order",
+      "calls": [
+        [
+          "spending_history",
+          {
+            "days": null
+          }
+        ]
+      ],
+      "result": "spending",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 6.109,
+      "done_ms": 6.211
+    },
+    {
+      "id": "similar-6",
+      "path": "rules",
+      "route": "analytics",
+      "classification": "analytics",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.494,
+      "done_ms": 4.599
+    },
+    {
+      "id": "similar-7",
+      "path": "rules",
+      "route": "recommendation",
+      "classification": "recommendation",
+      "calls": [
+        [
+          "companion_detail",
+          {
+            "alias": "Echo"
+          }
+        ]
+      ],
+      "result": "profile",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": true,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 7.061,
+      "done_ms": 7.183
+    },
+    {
+      "id": "multi-1",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.593,
+      "done_ms": 4.701
+    },
+    {
+      "id": "multi-2",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.983,
+      "done_ms": 5.087
+    },
+    {
+      "id": "multi-3",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.918,
+      "done_ms": 5.019
+    },
+    {
+      "id": "multi-4",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.433,
+      "done_ms": 4.535
+    },
+    {
+      "id": "multi-5",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.064,
+      "done_ms": 5.177
+    },
+    {
+      "id": "multi-6",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.328,
+      "done_ms": 4.431
+    },
+    {
+      "id": "multi-7",
+      "path": "rules",
+      "route": "clarify",
+      "classification": "clarify",
+      "calls": [],
+      "result": "clarification",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.313,
+      "done_ms": 4.417
+    },
+    {
+      "id": "unrelated-1",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.532,
+      "done_ms": 4.643
+    },
+    {
+      "id": "unrelated-2",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.396,
+      "done_ms": 4.561
+    },
+    {
+      "id": "unrelated-3",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.451,
+      "done_ms": 4.555
+    },
+    {
+      "id": "unrelated-4",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.182,
+      "done_ms": 4.291
+    },
+    {
+      "id": "unrelated-5",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 5.421,
+      "done_ms": 5.608
+    },
+    {
+      "id": "unrelated-6",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.783,
+      "done_ms": 4.884
+    },
+    {
+      "id": "unrelated-7",
+      "path": "rules",
+      "route": "help",
+      "classification": "help",
+      "calls": [],
+      "result": "help",
+      "route_ok": true,
+      "classification_ok": true,
+      "tools_ok": true,
+      "args_ok": null,
+      "card_ok": true,
+      "success": true,
+      "fallback": false,
+      "first_ms": 4.363,
+      "done_ms": 4.469
+    }
+  ]
+}

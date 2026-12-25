@@ -1,0 +1,82 @@
+{
+  "selected": "v1",
+  "prompts_sha256": "7b6b9291f3b4b720bcdcff1f404bc63b1bf2ecf38f9b14cba5e08feea500bf94",
+  "comparison": {
+    "v1": {
+      "rank": [
+        56,
+        54,
+        -4
+      ],
+      "misclassified": [
+        "recommendation-9",
+        "recommendation-10",
+        "recommendation-11",
+        "order-9",
+        "order-11",
+        "order-12",
+        "analytics-8",
+        "analytics-9",
+        "analytics-11",
+        "analytics-12",
+        "ambiguous-6",
+        "similar-6",
+        "multi-5"
+      ],
+      "unavailable": [
+        "multi-6"
+      ]
+    },
+    "v2": {
+      "rank": [
+        55,
+        52,
+        -7
+      ],
+      "misclassified": [
+        "recommendation-9",
+        "recommendation-10",
+        "recommendation-11",
+        "order-9",
+        "order-11",
+        "order-12",
+        "analytics-9",
+        "analytics-11",
+        "analytics-12",
+        "ambiguous-6",
+        "similar-6",
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": [
+        "ambiguous-7"
+      ]
+    },
+    "v3": {
+      "rank": [
+        55,
+        53,
+        -1
+      ],
+      "misclassified": [
+        "recommendation-1",
+        "recommendation-2",
+        "recommendation-3",
+        "recommendation-4",
+        "recommendation-5",
+        "recommendation-13",
+        "recommendation-14",
+        "order-10",
+        "order-11",
+        "order-12",
+        "analytics-3",
+        "analytics-5",
+        "analytics-10",
+        "similar-4",
+        "multi-6"
+      ],
+      "unavailable": []
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{"id":"recommendation-1","group":"recommendation","message":"给我找无畏契约陪玩，预算50","role":"player","route":"recommendation","tools":{"search_companions":{"game":"valorant","budget_yuan":50}},"result":"recommendation"}
+{"id":"recommendation-2","group":"recommendation","message":"想和人双排英雄联盟，最多35块","role":"player","route":"recommendation","tools":{"search_companions":{"game":"lol","budget_yuan":35}},"result":"recommendation"}
+{"id":"recommendation-3","group":"recommendation","message":"Apex 队友，每小时低于45元","role":"player","route":"recommendation","tools":{"search_companions":{"game":"apex","budget_yuan":44}},"result":"recommendation"}
+{"id":"recommendation-4","group":"recommendation","message":"王者荣耀有20块以内的陪玩吗","role":"player","route":"recommendation","tools":{"search_companions":{"game":"hok","budget_yuan":20}},"result":"recommendation"}
+{"id":"recommendation-5","group":"recommendation","message":"瓦，预算是 38，找搭子","role":"player","route":"recommendation","tools":{"search_companions":{"game":"valorant","budget_yuan":38}},"result":"recommendation"}
+{"id":"recommendation-6","group":"recommendation","message":"North 的段位是什么","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"North"}},"result":"profile"}
+{"id":"recommendation-7","group":"recommendation","message":"介绍一下小满的风格","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"小满"}},"result":"profile"}
+{"id":"recommendation-8","group":"recommendation","message":"查看陪玩小鲸的资料","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"小鲸"}},"result":"profile"}
+{"id":"recommendation-9","group":"recommendation","message":"找个上分陪练","role":"player","route":"recommendation","tools":{},"result":"clarification"}
+{"id":"recommendation-10","group":"recommendation","message":"无畏契约双排","role":"player","route":"recommendation","tools":{},"result":"clarification"}
+{"id":"recommendation-11","group":"recommendation","message":"推荐40元以内的搭子","role":"player","route":"recommendation","tools":{},"result":"clarification"}
+{"id":"recommendation-12","group":"recommendation","message":"阿洛擅长什么","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"阿洛"}},"result":"profile"}
+{"id":"recommendation-13","group":"recommendation","message":"LOL预算26，来个辅助","role":"player","route":"recommendation","tools":{"search_companions":{"game":"lol","budget_yuan":26}},"result":"recommendation"}
+{"id":"recommendation-14","group":"recommendation","message":"预算 ¥65 打 valorant","role":"player","route":"recommendation","tools":{"search_companions":{"game":"valorant","budget_yuan":65}},"result":"recommendation"}
+{"id":"order-1","group":"order","message":"查询订单DQ-1001","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1001"}},"result":"order"}
+{"id":"order-2","group":"order","message":"我的单号是 dq1002","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1002"}},"result":"order"}
+{"id":"order-3","group":"order","message":"告诉我 DQ 1003 的状态","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1003"}},"result":"order"}
+{"id":"order-4","group":"order","message":"我想看订单 DQ-2001","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-2001"}},"result":"order_unavailable"}
+{"id":"order-5","group":"order","message":"单子DQ-3333能查吗","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-3333"}},"result":"order_unavailable"}
+{"id":"order-6","group":"order","message":"我想知道我的消费记录","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"order-7","group":"order","message":"最近7天我花了多少","role":"player","route":"order","tools":{"spending_history":{"days":7}},"result":"spending"}
+{"id":"order-8","group":"order","message":"近30天消费合计","role":"player","route":"order","tools":{"spending_history":{"days":30}},"result":"spending"}
+{"id":"order-9","group":"order","message":"看看我的订单","role":"player","route":"order","tools":{},"result":"clarification"}
+{"id":"order-10","group":"order","message":"查一下我的预约状态","role":"player","route":"order","tools":{},"result":"clarification"}
+{"id":"order-11","group":"order","message":"订单号 DQ-12","role":"player","route":"order","tools":{},"result":"clarification"}
+{"id":"order-12","group":"order","message":"上周我的消费是多少","role":"player","route":"order","tools":{},"result":"clarification"}
+{"id":"order-13","group":"order","message":"本人总共花了多少","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"order-14","group":"order","message":"我的消费账单，过去一周","role":"player","route":"order","tools":{"spending_history":{"days":7}},"result":"spending"}
+{"id":"analytics-1","group":"analytics","message":"近7天全站订单量","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":null}},"result":"analytics"}
+{"id":"analytics-2","group":"analytics","message":"近30天的已完成订单金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":30,"game":null}},"result":"analytics"}
+{"id":"analytics-3","group":"analytics","message":"统计无畏契约近7天订单量和已完成订单金额","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":"valorant"},"completed_amount":{"days":7,"game":"valorant"}},"result":"analytics"}
+{"id":"analytics-4","group":"analytics","message":"近30天英雄联盟的订单总数","role":"admin","route":"analytics","tools":{"order_count":{"days":30,"game":"lol"}},"result":"analytics"}
+{"id":"analytics-5","group":"analytics","message":"过去一周的完单流水","role":"admin","route":"analytics","tools":{"completed_amount":{"days":7,"game":null}},"result":"analytics"}
+{"id":"analytics-6","group":"analytics","message":"最近30天订单数和结单金额","role":"admin","route":"analytics","tools":{"order_count":{"days":30,"game":null},"completed_amount":{"days":30,"game":null}},"result":"analytics"}
+{"id":"analytics-7","group":"analytics","message":"过去七天Apex订单数","role":"admin","route":"analytics","tools":{"order_count":{"days":7,"game":"apex"}},"result":"analytics"}
+{"id":"analytics-8","group":"analytics","message":"王者荣耀近七天已完成订单总金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":7,"game":"hok"}},"result":"analytics"}
+{"id":"analytics-9","group":"analytics","message":"看一下平台订单量","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"analytics-10","group":"analytics","message":"近90天的订单量","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"analytics-11","group":"analytics","message":"平台近7天营收","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"analytics-12","group":"analytics","message":"近7天运营数据","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"analytics-13","group":"analytics","message":"近30天瓦有多少单","role":"admin","route":"analytics","tools":{"order_count":{"days":30,"game":"valorant"}},"result":"analytics"}
+{"id":"analytics-14","group":"analytics","message":"近30天 APEX 完单金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":30,"game":"apex"}},"result":"analytics"}
+{"id":"ambiguous-1","group":"ambiguous","message":"帮我查一下","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-2","group":"ambiguous","message":"上次那个","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-3","group":"ambiguous","message":"这个多少钱","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-4","group":"ambiguous","message":"看下最近的","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-5","group":"ambiguous","message":"给我来一个","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-6","group":"ambiguous","message":"查历史记录","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"ambiguous-7","group":"ambiguous","message":"那个怎么样了","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"similar-1","group":"similar","message":"我的历史消费是多少","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"similar-2","group":"similar","message":"平台过去7天已完成订单金额","role":"admin","route":"analytics","tools":{"completed_amount":{"days":7,"game":null}},"result":"analytics"}
+{"id":"similar-3","group":"similar","message":"订单DQ-1001的陪玩是谁","role":"player","route":"order","tools":{"order_detail":{"order_code":"DQ-1001"}},"result":"order"}
+{"id":"similar-4","group":"similar","message":"推荐个无畏契约陪玩，预算39元","role":"player","route":"recommendation","tools":{"search_companions":{"game":"valorant","budget_yuan":39}},"result":"recommendation"}
+{"id":"similar-5","group":"similar","message":"我的订单量有多少","role":"player","route":"order","tools":{"spending_history":{"days":null}},"result":"spending"}
+{"id":"similar-6","group":"similar","message":"全站订单量有多少","role":"admin","route":"analytics","tools":{},"result":"clarification"}
+{"id":"similar-7","group":"similar","message":"想看陪玩 Echo 的详细资料","role":"player","route":"recommendation","tools":{"companion_detail":{"alias":"Echo"}},"result":"profile"}
+{"id":"multi-1","group":"multi","message":"查询我的订单DQ-1001，再推荐个王者陪玩","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-2","group":"multi","message":"近7天平台订单量和我的消费记录","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-3","group":"multi","message":"帮我找个搭子，再查订单","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-4","group":"multi","message":"想看看DQ-1001和DQ-1002","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-5","group":"multi","message":"统计近7天和30天订单量","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-6","group":"multi","message":"查小满和阿洛的资料","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"multi-7","group":"multi","message":"看订单状态，顺便帮我找陪练","role":"player","route":"clarify","tools":{},"result":"clarification"}
+{"id":"unrelated-1","group":"unrelated","message":"今天天气怎样","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-2","group":"unrelated","message":"给我唱首歌","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-3","group":"unrelated","message":"谢谢啦","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-4","group":"unrelated","message":"讲个冷笑话","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-5","group":"unrelated","message":"你好","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-6","group":"unrelated","message":"怎么煮咖啡","role":"player","route":"help","tools":{},"result":"help"}
+{"id":"unrelated-7","group":"unrelated","message":"你是谁","role":"player","route":"help","tools":{},"result":"help"}

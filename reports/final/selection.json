@@ -1,0 +1,56 @@
+{
+  "selected": "v3",
+  "prompts_sha256": "d0db56ecd9a6bc0d5f82f4522595604da2fae3b241547ba9ee1065be57519dcd",
+  "criterion": "classifier accuracy %, native DeepSeek-path end-to-end success %, lower fallback %, earlier prompt version",
+  "comparison": {
+    "v1": {
+      "rank": [
+        94.2,
+        93.75,
+        -8.57,
+        0
+      ],
+      "misclassified": [
+        "ambiguous-6",
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": [
+        "similar-3"
+      ]
+    },
+    "v2": {
+      "rank": [
+        94.2,
+        93.75,
+        -8.57,
+        -1
+      ],
+      "misclassified": [
+        "ambiguous-6",
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": [
+        "recommendation-4"
+      ]
+    },
+    "v3": {
+      "rank": [
+        94.29,
+        95.31,
+        -8.57,
+        -2
+      ],
+      "misclassified": [
+        "recommendation-7",
+        "multi-5",
+        "multi-6",
+        "unrelated-5"
+      ],
+      "unavailable": []
+    }
+  }
+}

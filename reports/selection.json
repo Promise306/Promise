@@ -1,0 +1,50 @@
+{
+  "selected": "v2",
+  "prompts_sha256": "aee007f679a0e4491d493635f0514c80dfda28b62ba9f676471c0e11ad97d5ef",
+  "comparison": {
+    "v1": {
+      "rank": [
+        66,
+        59,
+        -2
+      ],
+      "misclassified": [
+        "ambiguous-6",
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": []
+    },
+    "v2": {
+      "rank": [
+        66,
+        60,
+        -1
+      ],
+      "misclassified": [
+        "ambiguous-6",
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": []
+    },
+    "v3": {
+      "rank": [
+        65,
+        57,
+        -3
+      ],
+      "misclassified": [
+        "multi-4",
+        "multi-5",
+        "multi-6"
+      ],
+      "unavailable": [
+        "analytics-14",
+        "ambiguous-4"
+      ]
+    }
+  }
+}
